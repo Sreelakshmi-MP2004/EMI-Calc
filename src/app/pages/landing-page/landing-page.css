@@ -1,0 +1,16 @@
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqMTda9J5qF4TCUqgmJ-l7k5eZN3xrQCMfw&s') center/cover no-repeat;
+}
+
+.hero-section h1 {
+  letter-spacing: 1px;
+}
+
+.hero-section p {
+  font-size: 1.25rem;
+}
